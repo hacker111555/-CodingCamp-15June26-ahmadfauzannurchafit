@@ -1,0 +1,241 @@
+:root {
+  --primary-color: #6db0e7;
+  --background-color: #2f95e9;
+}
+body {
+  background-color: var(--background-color);
+  padding: 1rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.headerbox {
+  grid-column: span 2;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.box {
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+#username {
+  border-bottom: 2px dashed #5c53c4;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+/* Menghilangkan garis kotak hitam bawaan browser saat nama sedang diketik */
+#username:focus {
+  outline: none;
+  background-color: rgba(92, 83, 196, 0.1);
+  border-radius: 4px;
+}
+.timerbox {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.timerbox button {
+  background: none;
+  border: 1px solid #6db0e7;
+  color: #6db0e7;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.timerbox button:hover {
+  background-color: #6db0e7;
+  color: white;
+}
+.timerbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.timerbutton button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #919191;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.timerbutton button:hover {
+  background-color: #6db0e7;
+}
+
+.taskbox {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+}
+
+.taskbox h4 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.taskinput {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+#task-input {
+  flex: 1; /* Sihir Flexbox: menyuruh kolom input mengambil sisa ruang agar melebar otomatis */
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none; /* Menghilangkan garis hitam tebal standar browser saat diklik */
+}
+
+#addtask {
+  padding: 8px 16px;
+  background-color: #5c53c4; /* Warna ungu tombol sesuai gambar */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#addtask:hover {
+  background-color: #6db0e7; /* Warna biru saat hover */
+}
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Jarak renggang antar baris tugas */
+}
+
+.task-item {
+  display: flex;
+  align-items: center; /* Menyeimbangkan posisi checkbox, teks, dan tombol Delete agar rata tengah */
+  justify-content: space-between; /* Mendorong teks tugas ke kiri mentok dan tombol Delete ke kanan mentok */
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0; /* Garis pembatas tipis di bawah setiap tugas */
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-delete {
+  padding: 4px 8px;
+  background-color: #e57373; /* Warna merah pastel sesuai gambar */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.card-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Mengatur judul tulisan 'Quick Links' */
+.linkbox h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+/* Mengatur baris input agar berjejer ke samping */
+.links-input-container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Mengatur kolom nama link dan kolom URL */
+#link-name,
+#link-url {
+  flex: 1; /* Membuat kedua kolom input membagi ruang sama rata */
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+/* Mengatur gaya tombol 'Add Link' */
+#btn-add-link {
+  padding: 8px 16px;
+  background-color: #5c53c4; /* Warna ungu serasi */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap; /* Mencegah tulisan tombol turun ke bawah kalau kesempitan */
+}
+#btn-add-link:hover {
+  background-color: #6db0e7; /* Warna biru saat hover */
+}
+
+/* Wadah untuk tombol pintasan setelah ditambahkan */
+.links-display-container {
+  display: flex;
+  flex-wrap: wrap; /* Sihir Flexbox: jika tombol sudah terlalu panjang ke kanan, otomatis turun ke baris baru */
+  gap: 10px;
+  margin-top: 5px;
+}
+
+/* Gaya tombol pintasan (kapsul biru) */
+.link-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #537ec5; /* Warna biru sesuai gambar kamu */
+  color: white;
+  text-decoration: none; /* Menghilangkan garis bawah standar link (<a>) */
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.link-badge:hover {
+  background-color: #426aa7; /* Efek agak gelap saat disorot mouse */
+}
+
+/* Tombol silang kecil (x) untuk menghapus link */
+.btn-remove-link {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7); /* Warna putih agak transparan */
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 0.8rem;
+}
+
+.btn-remove-link:hover {
+  color: white; /* Menyala putih terang saat disorot mouse */
+}
