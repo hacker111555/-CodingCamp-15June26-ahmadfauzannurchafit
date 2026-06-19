@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="box headerbox">
+        <h1 id="timer">00:00:00</h1>
+        <span id="date">Date...</span>
+        <h2 id="greeting">
+          Hello, <span id="username" contenteditable="true">User</span>
+        </h2>
+      </div>
+
+      <div class="box timerbox">
+        <div class="timerd">
+          <button onclick="setTimerDuration(25)">25m</button>
+          <button onclick="setTimerDuration(50)">50m</button>
+          <button onclick="setTimerDuration(5)">5m</button>
+          <span id="menit">25</span>:
+          <span id="detik">00</span>
+        </div>
+        <div class="timerbutton">
+          <button id="start">Start</button>
+          <button id="stop">Stop</button>
+          <button id="reset">Reset</button>
+        </div>
+      </div>
+
+      <div class="box taskbox">
+        <h4>Task</h4>
+        <div id="taskinput">
+          <input type="text" id="taskInput" placeholder="Tambah tugas..." />
+          <button id="addtask">Tambah</button>
+          <ul id="task-list"></ul>
+        </div>
+      </div>
+      <div class="box linkbox">
+        <h3>Links</h3>
+        <div class="links-input-container">
+          <input type="text" id="link-name" placeholder="Link name" />
+          <input type="text" id="link-url" placeholder="URL" />
+          <button id="btn-add-link">Add Link</button>
+        </div>
+
+        <div id="links-container" class="links-display-container"></div>
+      </div>
+    </div>
+    <script src="javascript/script.js"></script>
+  </body>
+</html>
